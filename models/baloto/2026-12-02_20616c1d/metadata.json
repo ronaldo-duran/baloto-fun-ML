@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-07_85533682",
+  "version": "2026-12-02_20616c1d",
   "juego": "baloto",
   "modelo_produccion": "logistica",
   "modelos": [
@@ -7,19 +7,19 @@
     "gradient_boosting"
   ],
   "datos": {
-    "hash": "fa630dd923731275c00bf2f68398748b6f8d44f27db3437be6ff7dbc9aadf9db",
-    "n_sorteos": 652,
+    "hash": "47ee43501274eb81c156063d6f42569dfee58985157567830a2daf9b831b3422",
+    "n_sorteos": 663,
     "primer_sorteo": 2081,
-    "ultimo_sorteo": 2732,
+    "ultimo_sorteo": 2743,
     "fecha_inicio": "2021-05-01",
-    "fecha_fin": "2026-11-07"
+    "fecha_fin": "2026-12-02"
   },
   "entrenamiento": {
     "sorteos_objetivo": [
       2181,
-      2732
+      2743
     ],
-    "n_objetivo": 552,
+    "n_objetivo": 563,
     "warmup": 100,
     "semilla": 42,
     "hiperparametros": {
@@ -51,12 +51,12 @@
       "dia_miercoles",
       "dia_sabado"
     ],
-    "hash": "b8ff8904ab8efa5de9da49a2f50a3e4095d53f830db7147c6e0dc1533fb0c0a9"
+    "hash": "5a31ea6fa525e31b2543f8c05a51b759cd31f2ce5f6787116e9d1c749daa67de"
   },
   "codigo": {
     "version_paquete": "0.1.0",
     "hash": "7fd135931640ce769582b39d1885fd93029b1414f203d49ced144aef1ef1bbf5",
-    "git_commit": "5c54651"
+    "git_commit": "0e63255"
   },
   "entorno": {
     "python": "3.12.16",
@@ -69,40 +69,40 @@
       "warmup": 100,
       "min_train": 150,
       "refit_every": 10,
-      "n_sorteos_prueba": 402,
+      "n_sorteos_prueba": 413,
       "primer_sorteo_prueba": 2331,
-      "ultimo_sorteo_prueba": 2732,
+      "ultimo_sorteo_prueba": 2743,
       "fecha_inicio_prueba": "2023-09-23",
-      "fecha_fin_prueba": "2026-11-07"
+      "fecha_fin_prueba": "2026-12-02"
     },
     "modelos": {
       "constante": {
-        "aciertos_top5": 0.619403,
+        "aciertos_top5": 0.617433,
         "skill_log_loss_balotas": 0.0,
-        "accuracy_superbalota": 0.0597015,
-        "p_aciertos_monte_carlo": 0.140486,
+        "accuracy_superbalota": 0.0871671,
+        "p_aciertos_monte_carlo": 0.147385,
         "p_log_loss_monte_carlo": 1.0
       },
       "frecuencia": {
-        "aciertos_top5": 0.534826,
-        "skill_log_loss_balotas": -0.00367157,
-        "accuracy_superbalota": 0.0597015,
-        "p_aciertos_monte_carlo": 0.919908,
-        "p_log_loss_monte_carlo": 0.905409
+        "aciertos_top5": 0.542373,
+        "skill_log_loss_balotas": -0.00359115,
+        "accuracy_superbalota": 0.0556901,
+        "p_aciertos_monte_carlo": 0.891411,
+        "p_log_loss_monte_carlo": 0.90041
       },
       "logistica": {
-        "aciertos_top5": 0.542289,
-        "skill_log_loss_balotas": -0.0454007,
-        "accuracy_superbalota": 0.0820896,
-        "p_aciertos_monte_carlo": 0.881412,
-        "p_log_loss_monte_carlo": 0.662434
+        "aciertos_top5": 0.554479,
+        "skill_log_loss_balotas": -0.0438081,
+        "accuracy_superbalota": 0.0799031,
+        "p_aciertos_monte_carlo": 0.789321,
+        "p_log_loss_monte_carlo": 0.541446
       },
       "gradient_boosting": {
-        "aciertos_top5": 0.554726,
-        "skill_log_loss_balotas": -0.00400977,
-        "accuracy_superbalota": 0.0621891,
-        "p_aciertos_monte_carlo": 0.792621,
-        "p_log_loss_monte_carlo": 0.607239
+        "aciertos_top5": 0.554479,
+        "skill_log_loss_balotas": -0.00395569,
+        "accuracy_superbalota": 0.062954,
+        "p_aciertos_monte_carlo": 0.79872,
+        "p_log_loss_monte_carlo": 0.613339
       }
     }
   }
