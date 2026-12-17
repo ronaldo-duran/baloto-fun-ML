@@ -1,60 +1,60 @@
 {
   "juegos": {
     "baloto": {
-      "predicciones": 32,
-      "conciliadas": 31,
-      "aciertos": 28,
-      "aciertos_esperados_azar": 18.0233,
+      "predicciones": 33,
+      "conciliadas": 32,
+      "aciertos": 29,
+      "aciertos_esperados_azar": 18.6047,
       "banda95_aciertos": [
-        10.5828,
-        25.4637
+        11.0452,
+        26.1641
       ],
-      "z_aciertos": 2.62813,
+      "z_aciertos": 2.69528,
       "aciertos_superbalota": 3,
-      "aciertos_superbalota_esperados": 1.9375,
+      "aciertos_superbalota_esperados": 2.0,
       "banda95_superbalota": [
-        -0.704073,
-        4.57907
+        -0.683841,
+        4.68384
       ],
-      "log_loss_medio": 0.356221,
+      "log_loss_medio": 0.356536,
       "log_loss_constante": 0.359445,
-      "percentil_resultado_medio": 67.9245,
+      "percentil_resultado_medio": 67.6778,
       "pendientes": [
         {
-          "n_sorteo": 2748,
-          "fecha_sorteo": "2026-12-14",
-          "combinacion": "11-20-24-31-35",
+          "n_sorteo": 2750,
+          "fecha_sorteo": "2026-12-19",
+          "combinacion": "09-32-33-35-42",
           "superbalota_sugerida": 10,
-          "modelo_version": "2026-12-12_9f244c6a"
+          "modelo_version": "2026-12-16_1a663b83"
         }
       ]
     },
     "revancha": {
-      "predicciones": 32,
-      "conciliadas": 31,
-      "aciertos": 18,
-      "aciertos_esperados_azar": 18.0233,
+      "predicciones": 33,
+      "conciliadas": 32,
+      "aciertos": 20,
+      "aciertos_esperados_azar": 18.6047,
       "banda95_aciertos": [
-        10.5828,
-        25.4637
+        11.0452,
+        26.1641
       ],
-      "z_aciertos": -0.00612619,
+      "z_aciertos": 0.361782,
       "aciertos_superbalota": 2,
-      "aciertos_superbalota_esperados": 1.9375,
+      "aciertos_superbalota_esperados": 2.0,
       "banda95_superbalota": [
-        -0.704073,
-        4.57907
+        -0.683841,
+        4.68384
       ],
-      "log_loss_medio": 0.364736,
+      "log_loss_medio": 0.363853,
       "log_loss_constante": 0.359445,
-      "percentil_resultado_medio": 56.301,
+      "percentil_resultado_medio": 57.3728,
       "pendientes": [
         {
-          "n_sorteo": 2748,
-          "fecha_sorteo": "2026-12-14",
-          "combinacion": "15-17-18-30-31",
-          "superbalota_sugerida": 5,
-          "modelo_version": "2026-12-12_a34b6f3a"
+          "n_sorteo": 2750,
+          "fecha_sorteo": "2026-12-19",
+          "combinacion": "04-12-18-27-31",
+          "superbalota_sugerida": 8,
+          "modelo_version": "2026-12-16_20b8fbd7"
         }
       ]
     }
