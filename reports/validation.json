@@ -6,49 +6,49 @@
   "resumen": {
     "juegos": {
       "baloto": {
-        "n_sorteos": 674,
+        "n_sorteos": 675,
         "fecha_min": "2021-05-01",
-        "fecha_max": "2026-12-28",
+        "fecha_max": "2026-12-30",
         "n_sorteo_min": 2081,
-        "n_sorteo_max": 2754,
+        "n_sorteo_max": 2755,
         "sorteos_por_anio": {
           "2021": 70,
           "2022": 105,
           "2023": 104,
           "2024": 104,
           "2025": 136,
-          "2026": 155
+          "2026": 156
         },
         "sorteos_por_dia": {
           "lunes": 83,
-          "miércoles": 295,
+          "miércoles": 296,
           "sábado": 296
         }
       },
       "revancha": {
-        "n_sorteos": 674,
+        "n_sorteos": 675,
         "fecha_min": "2021-05-01",
-        "fecha_max": "2026-12-28",
+        "fecha_max": "2026-12-30",
         "n_sorteo_min": 2081,
-        "n_sorteo_max": 2754,
+        "n_sorteo_max": 2755,
         "sorteos_por_anio": {
           "2021": 70,
           "2022": 105,
           "2023": 104,
           "2024": 104,
           "2025": 136,
-          "2026": 155
+          "2026": 156
         },
         "sorteos_por_dia": {
           "lunes": 83,
-          "miércoles": 295,
+          "miércoles": 296,
           "sábado": 296
         }
       }
     },
     "cruce_baloto_revancha": {
       "comparable": true,
-      "sorteos_en_ambos": 674,
+      "sorteos_en_ambos": 675,
       "solo_baloto": [],
       "solo_revancha": [],
       "misma_numeracion_distinta_fecha": [],
